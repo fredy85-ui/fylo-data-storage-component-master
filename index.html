@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="atyle.css">
+  <title>Frontend Mentor | Fylo data storage component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+</head>
+<body>
+  <main class="container">
+    <h1 class="visual-hidden">Fylo</h1>
+    <section class="file">
+      <figure class="file__logo">
+        <img src="images/logo.svg" alt="fylo">
+      </figure>
+      <div class="file__menu">
+        <button class="file__button"
+         id="documenr"
+         aria-label="document"><img src="images/icon-document.svg" alt=""></button> 
+        <button class="file__button"
+         id="folder"
+         aria-label="folder"><img src="images/icon-folder.svg" alt=""></button> 
+        <button class="file__button"
+         id="upload"
+         aria-label="upload"><img src="images/icon-upload.svg" alt=""></button> 
+      </div>
+    </section>
+    <section class="storage">
+      <p class="storage__description">
+        You’ve used <span>815 GB</span> of your storage
+      </p>
+      <div class="storage__box">
+        <div class="storage__barra-vacia">
+          <div class="storage__barra-llena">
+            <div class="storage__barra-rueda"></div>
+          </div>
+        </div>
+        <p class="storage__star" >0 GB</p>
+        <p class="storage__end" >1000 GB</p>
+      </div>
+      <div class="storage__result">
+        <p class="storage__capacidad"><span>185</span> GB LEFT <div class="flecha"></div></p>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
